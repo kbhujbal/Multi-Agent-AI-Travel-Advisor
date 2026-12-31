@@ -31,7 +31,6 @@ class Settings:
     # --- Logistics ---
     google_maps_api_key: str = field(default_factory=lambda: os.getenv("GOOGLE_MAPS_API_KEY", ""))
     openweather_api_key: str = field(default_factory=lambda: os.getenv("OPENWEATHER_API_KEY", ""))
-    exchange_rate_api_key: str = field(default_factory=lambda: os.getenv("EXCHANGE_RATE_API_KEY", ""))
 
     # --- RAG ---
     openai_api_key: str = field(default_factory=lambda: os.getenv("OPENAI_API_KEY", ""))
@@ -46,7 +45,7 @@ class Settings:
     yelp_base_url: str = "https://api.yelp.com/v3"
     google_maps_base_url: str = "https://maps.googleapis.com/maps/api/directions"
     openweather_base_url: str = "https://api.openweathermap.org/data/2.5"
-    exchange_rate_base_url: str = "https://api.exchangerate.host"
+    exchange_rate_base_url: str = "https://allratestoday.com/api/compat/exchangerate-host"
     rest_countries_base_url: str = "https://restcountries.com/v3.1"
     travelbriefing_base_url: str = "https://travelbriefing.org"
 

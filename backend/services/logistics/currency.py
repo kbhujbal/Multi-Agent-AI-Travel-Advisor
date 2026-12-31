@@ -1,7 +1,7 @@
 """
 Exchange rate API client.
-Uses exchangerate.host (free, no key required for basic usage)
-and Fixer.io as alternative.
+Uses European Central Bank reference rates hosted by AllRatesToday (no key,
+about 30 currencies), then open.er-api.com for other currencies.
 """
 
 import logging
@@ -28,9 +28,6 @@ class CurrencyClient(BaseAPIClient):
             "base": base_currency.upper(),
             "symbols": target_currency.upper(),
         }
-
-        if settings.exchange_rate_api_key:
-            params["access_key"] = settings.exchange_rate_api_key
 
         data = await self._get("/latest", params=params)
         if not data:
