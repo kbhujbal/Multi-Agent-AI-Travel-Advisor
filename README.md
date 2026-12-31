@@ -110,7 +110,6 @@ python main.py
 | Key | Purpose |
 |-----|---------|
 | `OPENAI_API_KEY` | RAG embeddings (only if using knowledge base) |
-| `EXCHANGE_RATE_API_KEY` | Currency rates (fallback uses free API without key) |
 
 Services gracefully skip any provider whose key isn't configured.
 

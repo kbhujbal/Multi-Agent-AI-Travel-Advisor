@@ -162,7 +162,7 @@ backend/
 
 ### Why fallback patterns?
 - Flight: Amadeus (primary) --> SerpApi (fallback)
-- Currency: exchangerate.host --> open.er-api.com (free, no key)
+- Currency: AllRatesToday (ECB rates) --> open.er-api.com (both free, no key)
 - Services return empty results instead of errors when keys aren't configured
 
 ## Performance
